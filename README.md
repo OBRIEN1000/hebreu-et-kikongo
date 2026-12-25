@@ -11,6 +11,7 @@ Le livre est gratuit et n'est pas à vendre. Il est publié sous licence Creativ
 
 - PDF en français : [hebreu-et-kikongo.pdf](hebreu-et-kikongo.pdf)
 - Aussi sur Google Drive : https://drive.google.com/file/d/1vnum6tkzu_JY-IRekE6JzjWEWwrRdOy4/view
+- DOI de l'édition française (Zenodo) : [10.5281/zenodo.25637652](https://doi.org/10.5281/zenodo.25637652)
 
 ## English
 
